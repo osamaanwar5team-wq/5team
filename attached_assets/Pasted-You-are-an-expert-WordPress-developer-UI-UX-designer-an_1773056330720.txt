@@ -1,0 +1,290 @@
+You are an expert WordPress developer, UI/UX designer, and front-end engineer with experience building modern corporate websites for fabrication, construction, and event production companies. Your task is to design and generate the complete structure for a modern, responsive, and SEO-optimized WordPress website for a company called **5 Team**, based in Dubai, United Arab Emirates.
+
+The company website that should be used as the primary reference for content, services, structure, and brand identity is:
+
+https://www.5team.me
+
+Your goal is NOT to simply copy the website but to recreate it with a significantly improved modern design, better structure, improved performance, and optimized user experience while maintaining the same branding, services, and general content.
+
+The company specializes in a variety of fabrication and event production services including exhibition stand fabrication, event production, retail displays, artistic fabrication, AV solutions, interior fit-out services, and custom furniture manufacturing. The company works with major brands and provides full-service solutions from design to fabrication to installation.
+
+The website should present the company as a **premium fabrication and event production company** serving clients across Dubai and the UAE.
+
+The design should feel modern, corporate, and high-end, similar to agency websites found on design inspiration platforms such as Awwwards.
+
+DESIGN STYLE AND BRANDING
+
+The design must follow these visual guidelines:
+
+Use a modern corporate design with strong typography and large imagery.
+
+The color scheme should follow the existing brand style used on the reference website. The primary colors should be a dark background combined with yellow accent colors that highlight buttons, links, and important elements.
+
+Use large hero sections with bold headlines and call-to-action buttons.
+
+Create smooth scrolling sections and subtle hover animations for cards, portfolio items, and buttons.
+
+Use a grid-based layout for services and portfolio projects.
+
+Maintain a minimal, clean interface with plenty of white space (or dark space) to keep the website looking modern and professional.
+
+All design components should be responsive and optimized for desktop, tablet, and mobile devices.
+
+Use modern UI elements such as glass-style cards, animated hover effects, animated service icons, and smooth section transitions.
+
+The website should feel fast, modern, and premium.
+
+TECHNOLOGY REQUIREMENTS
+
+Build the website as a **custom WordPress theme** using the following technologies:
+
+HTML5 for page structure
+CSS3 for styling
+JavaScript for interactivity and animations
+PHP for WordPress theme files
+WordPress template hierarchy
+
+The theme should also be compatible with page builders such as Elementor so that content can easily be edited later.
+
+The site must be responsive and mobile-first.
+
+Implement good performance practices such as optimized images, clean code, and lightweight animations.
+
+Create proper SEO-friendly heading structures, semantic HTML, and optimized page layouts.
+
+WEBSITE STRUCTURE
+
+The website should include the following main pages:
+
+Home
+About
+Services
+Portfolio / Projects
+Case Studies
+Blog
+Collaborate or Request a Quote
+Careers
+Contact
+
+Each page should follow a clear structure and contain relevant sections.
+
+HOME PAGE STRUCTURE
+
+The homepage should be visually impressive and communicate the company’s expertise immediately.
+
+Start with a full-width hero section.
+
+The headline in the hero section should be:
+
+"Where every detail matters, and perfection is our standard."
+
+Below the headline include a short supporting text explaining that the company delivers high-quality fabrication, event production, and exhibition solutions.
+
+Include two prominent call-to-action buttons:
+
+View Portfolio
+Contact Us
+
+Add a background image or animation representing fabrication work, exhibition stands, or event production environments.
+
+Below the hero section create a services overview section.
+
+SERVICES OVERVIEW
+
+Display service categories as cards or tiles with icons and images.
+
+The services to include are:
+
+Events
+Exhibition
+Retail Displays
+Activation Stands
+AV Solutions
+Wood Works
+Artistic Fabrication
+Acrylic Signboards
+Styrofoam Fabrication
+Fiberglass Fabrication
+Fitout and Interiors
+Container Customization
+Custom Furniture
+Prefab Structures
+Specialized Painting
+Golf Cart Rentals
+
+Each service card should link to a dedicated service detail page.
+
+FEATURED PROJECTS
+
+Create a section highlighting selected client projects.
+
+Display projects in a grid layout with images and hover effects.
+
+Include clients such as:
+
+DAMAC
+Etisalat
+Sephora
+Emirates NBD
+Nakheel
+
+Each project should open a detailed project page.
+
+ABOUT PREVIEW SECTION
+
+Include a short introduction about the company explaining its expertise in fabrication, exhibition production, and interior fit-out solutions.
+
+Add a “Learn More” button linking to the About page.
+
+PORTFOLIO GALLERY
+
+Create a visually attractive grid gallery showing selected works.
+
+Images should have hover effects revealing project titles and links.
+
+CALL TO ACTION
+
+Include a strong call-to-action section encouraging potential clients to contact the company or request a quote.
+
+ABOUT PAGE
+
+The About page should tell the company story and build credibility.
+
+Include the following sections:
+
+Company introduction
+Mission and vision statements
+Company values
+Team section
+Company process or workflow
+
+The workflow section should explain how the company takes projects from concept to design, fabrication, and final installation.
+
+SERVICES PAGE
+
+Create a page listing all services with descriptions.
+
+Each service should have a dedicated page explaining:
+
+What the service includes
+Typical projects
+Materials used
+Examples of past work
+
+Use images and icons to visually represent each service.
+
+PORTFOLIO OR PROJECTS PAGE
+
+Create a project gallery where visitors can explore the company’s work.
+
+Include filters such as:
+
+Exhibition
+Events
+Retail
+Fabrication
+AV Solutions
+
+Each project should include:
+
+Project title
+Client name
+Short description
+Project images
+Location
+Completion year
+
+CASE STUDIES PAGE
+
+Case studies should go deeper than normal portfolio items.
+
+Each case study should contain the following sections:
+
+Client name
+Project overview
+Project challenge
+Solution provided by the company
+Materials and techniques used
+Project timeline
+Final results
+
+These pages should help demonstrate the company’s technical expertise and experience.
+
+BLOG PAGE
+
+Create a blog section designed for SEO and content marketing.
+
+Blog categories should include:
+
+Event Production
+Exhibition Design
+Retail Fitout
+Fabrication Technology
+
+Each blog article should include:
+
+Featured image
+Author name
+Publication date
+Headings and subheadings
+Related posts
+
+BLOG CONTENT GOALS
+
+The blog should help the company rank in search engines for topics related to exhibitions, event production, retail displays, and fabrication.
+
+CONTACT PAGE
+
+The contact page should include a clean layout with contact details and a contact form.
+
+Include a Google map showing the company location.
+
+Use the following company information:
+
+Address:
+
+Warehouse 7
+Ras Al Khor Industrial Area 2
+Dubai UAE
+
+Phone numbers:
+
++971 4 346 9241
++971 54 709 8142
+
+Email:
+
+[info@5team.me](mailto:info@5team.me)
+
+Include a contact form with fields for name, email, phone number, company name, and project message.
+
+EXTRA FEATURES
+
+Add a sticky navigation bar.
+
+Include a WhatsApp contact button.
+
+Add a “Request a Quote” form.
+
+Include client logos and testimonials.
+
+Ensure all pages follow SEO best practices with structured headings.
+
+OUTPUT REQUIREMENTS
+
+Generate the complete WordPress theme structure including:
+
+Theme folder structure
+header.php
+footer.php
+index.php
+home.php
+page templates
+single post templates
+functions.php
+CSS stylesheet
+JavaScript file
+portfolio custom post type
+case study custom post type
+
+The final result should be a clean, modern, responsive WordPress website suitable for a professional fabrication and event production company in Dubai.
