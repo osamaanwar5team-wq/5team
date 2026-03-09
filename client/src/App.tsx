@@ -3,16 +3,53 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { MessageCircle } from "lucide-react";
 import NotFound from "@/pages/not-found";
+import { Home } from "@/pages/Home";
+import { About } from "@/pages/About";
+import { Services } from "@/pages/Services";
+import { Portfolio } from "@/pages/Portfolio";
+import { CaseStudies } from "@/pages/CaseStudies";
+import { Blog } from "@/pages/Blog";
+import { Contact } from "@/pages/Contact";
+import { Careers } from "@/pages/Careers";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+
+function FloatingWhatsApp() {
+  return (
+    <a 
+      href="https://wa.me/971547098142" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-lg shadow-[#25D366]/20 hover:scale-110 transition-transform duration-300 z-50"
+    >
+      <MessageCircle className="w-7 h-7" />
+    </a>
+  );
+}
 
 function Router() {
   return (
-    <Switch>
-      {/* Add pages below */}
-      {/* <Route path="/" component={Home}/> */}
-      {/* Fallback to 404 */}
-      <Route component={NotFound} />
-    </Switch>
+    <div className="min-h-screen flex flex-col font-sans selection:bg-primary selection:text-black">
+      <Navbar />
+      <main className="flex-grow">
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/about" component={About} />
+          <Route path="/services" component={Services} />
+          <Route path="/projects" component={Portfolio} />
+          <Route path="/case-studies" component={CaseStudies} />
+          <Route path="/blog" component={Blog} />
+          <Route path="/careers" component={Careers} />
+          <Route path="/contact" component={Contact} />
+          {/* Fallback to 404 */}
+          <Route component={NotFound} />
+        </Switch>
+      </main>
+      <Footer />
+      <FloatingWhatsApp />
+    </div>
   );
 }
 
