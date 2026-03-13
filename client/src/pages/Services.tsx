@@ -13,14 +13,14 @@ import signageImg from "@/assets/images/service-signage.png";
 import logisticsImg from "@/assets/images/service-logistics.png";
 
 const allServices = [
-  { icon: LayoutTemplate, title: "Exhibition Stands", desc: "Custom designed and fabricated stands that maximize brand visibility at major trade shows.", tags: ["Custom Design", "Modular", "Double Decker"], img: exhibitionImg },
-  { icon: Box, title: "Event Production", desc: "Comprehensive staging, seating, and thematic environments for corporate and VIP events.", tags: ["Staging", "Theming", "Rigging"], img: eventsImg },
-  { icon: Map, title: "Retail Displays", desc: "High-end pop-ups, kiosks, and permanent retail fixtures that drive foot traffic and sales.", tags: ["Kiosks", "Pop-ups", "Product Displays"], img: retailImg },
-  { icon: MonitorPlay, title: "AV Solutions", desc: "State-of-the-art audio, video, and lighting integration to create immersive experiences.", tags: ["LED Screens", "Lighting Design", "Sound Systems"], img: avImg },
-  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry and joinery for custom furniture, paneling, and structural elements.", tags: ["Custom Furniture", "Joinery", "CNC Routing"], img: woodImg },
-  { icon: Brush, title: "Artistic Fabrication", desc: "Unique sculptural elements, prop making, and specialized painting for thematic setups.", tags: ["Styrofoam", "Fiberglass", "Sculptures"], img: artImg },
-  { icon: PenTool, title: "Signage & Branding", desc: "Acrylic signboards, 3D lettering, and illuminated branding elements.", tags: ["3D Letters", "Neon Signs", "Wayfinding"], img: signageImg },
-  { icon: Truck, title: "Logistics & Install", desc: "End-to-end transport, handling, and on-site execution ensuring safe delivery.", tags: ["Transport", "Setup", "Dismantling"], img: logisticsImg }
+  { slug: "exhibition-stands", icon: LayoutTemplate, title: "Exhibition Stands", desc: "Custom designed and fabricated stands that maximize brand visibility at major trade shows.", tags: ["Custom Design", "Modular", "Double Decker"], img: exhibitionImg },
+  { slug: "event-production", icon: Box, title: "Event Production", desc: "Comprehensive staging, seating, and thematic environments for corporate and VIP events.", tags: ["Staging", "Theming", "Rigging"], img: eventsImg },
+  { slug: "retail-displays", icon: Map, title: "Retail Displays", desc: "High-end pop-ups, kiosks, and permanent retail fixtures that drive foot traffic and sales.", tags: ["Kiosks", "Pop-ups", "Product Displays"], img: retailImg },
+  { slug: "av-solutions", icon: MonitorPlay, title: "AV Solutions", desc: "State-of-the-art audio, video, and lighting integration to create immersive experiences.", tags: ["LED Screens", "Lighting Design", "Sound Systems"], img: avImg },
+  { slug: "wood-works", icon: Hammer, title: "Wood Works", desc: "Precision carpentry and joinery for custom furniture, paneling, and structural elements.", tags: ["Custom Furniture", "Joinery", "CNC Routing"], img: woodImg },
+  { slug: "artistic-fabrication", icon: Brush, title: "Artistic Fabrication", desc: "Unique sculptural elements, prop making, and specialized painting for thematic setups.", tags: ["Styrofoam", "Fiberglass", "Sculptures"], img: artImg },
+  { slug: "signage-branding", icon: PenTool, title: "Signage & Branding", desc: "Acrylic signboards, 3D lettering, and illuminated branding elements.", tags: ["3D Letters", "Neon Signs", "Wayfinding"], img: signageImg },
+  { slug: "logistics-install", icon: Truck, title: "Logistics & Install", desc: "End-to-end transport, handling, and on-site execution ensuring safe delivery.", tags: ["Transport", "Setup", "Dismantling"], img: logisticsImg }
 ];
 
 export function Services() {
@@ -44,7 +44,7 @@ export function Services() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {allServices.map((service, idx) => (
-              <Link key={idx} href="/contact">
+              <Link key={idx} href={`/services/${service.slug}`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3] block h-full w-full">
                   <img 
                     src={service.img} 
