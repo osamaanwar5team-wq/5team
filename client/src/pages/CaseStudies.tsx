@@ -21,7 +21,7 @@ export function CaseStudies() {
       {/* Featured Case Study */}
       <section className="py-24">
         <div className="container mx-auto px-6 md:px-12">
-          <Link href="/case-studies/immersive-tech-pavilion">
+          <Link href="/contact">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 border border-white/10 rounded-sm overflow-hidden group cursor-pointer hover:border-primary/50 transition-colors block">
               <div className="aspect-square lg:aspect-auto relative overflow-hidden">
                 <img 
