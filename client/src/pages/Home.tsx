@@ -5,13 +5,21 @@ import project1 from "@/assets/images/project-1.png";
 import project2 from "@/assets/images/project-2.png";
 import project3 from "@/assets/images/project-3.png";
 
+// Import service images
+import exhibitionImg from "@/assets/images/service-exhibition.png";
+import eventsImg from "@/assets/images/service-events.png";
+import retailImg from "@/assets/images/service-retail.png";
+import avImg from "@/assets/images/service-av.png";
+import woodImg from "@/assets/images/service-wood.png";
+import artImg from "@/assets/images/service-art.png";
+
 const services = [
-  { icon: Layout, title: "Exhibition", desc: "Custom stands that command attention" },
-  { icon: Settings, title: "Events", desc: "End-to-end production solutions" },
-  { icon: HomeIcon, title: "Retail Displays", desc: "Engaging pop-ups & kiosks" },
-  { icon: MonitorPlay, title: "AV Solutions", desc: "Immersive tech & lighting" },
-  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry & joinery" },
-  { icon: Brush, title: "Artistic Fabrication", desc: "Unique structural designs" }
+  { icon: Layout, title: "Exhibition", desc: "Custom stands that command attention", img: exhibitionImg },
+  { icon: Settings, title: "Events", desc: "End-to-end production solutions", img: eventsImg },
+  { icon: HomeIcon, title: "Retail Displays", desc: "Engaging pop-ups & kiosks", img: retailImg },
+  { icon: MonitorPlay, title: "AV Solutions", desc: "Immersive tech & lighting", img: avImg },
+  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry & joinery", img: woodImg },
+  { icon: Brush, title: "Artistic Fabrication", desc: "Unique structural designs", img: artImg }
 ];
 
 const projects = [
@@ -118,13 +126,22 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service, idx) => (
-              <div key={idx} className="glass-card p-10 hover-lift group cursor-pointer border border-white/5 hover:border-primary/30 transition-colors">
-                <div className="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                  <service.icon className="w-6 h-6 text-primary group-hover:text-black transition-colors" />
+              <div key={idx} className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3]">
+                <img 
+                  src={service.img} 
+                  alt={service.title}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>
+                
+                <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-300">
+                  <div className="w-12 h-12 bg-primary text-black rounded-xl flex items-center justify-center mb-4 transform scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300 delay-75">
+                    <service.icon className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2 text-white">{service.title}</h3>
+                  <p className="text-white/70 text-sm leading-relaxed mb-4">{service.desc}</p>
+                  <div className="w-8 h-[1px] bg-white/20 group-hover:w-full group-hover:bg-primary transition-all duration-500 delay-150"></div>
                 </div>
-                <h3 className="text-xl font-bold mb-3 text-white">{service.title}</h3>
-                <p className="text-white/50 text-sm leading-relaxed mb-6">{service.desc}</p>
-                <div className="w-8 h-[1px] bg-white/20 group-hover:w-full group-hover:bg-primary transition-all duration-500"></div>
               </div>
             ))}
           </div>
