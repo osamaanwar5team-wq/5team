@@ -10,6 +10,7 @@ import { About } from "@/pages/About";
 import { Services } from "@/pages/Services";
 import { ServiceDetail } from "@/pages/ServiceDetail";
 import { Portfolio } from "@/pages/Portfolio";
+import { ProjectDetail } from "@/pages/ProjectDetail";
 import { CaseStudies } from "@/pages/CaseStudies";
 import { Blog } from "@/pages/Blog";
 import { Contact } from "@/pages/Contact";
@@ -41,6 +42,7 @@ function Router() {
           <Route path="/services" component={Services} />
           <Route path="/services/:slug" component={ServiceDetail} />
           <Route path="/projects" component={Portfolio} />
+          <Route path="/projects/:slug" component={ProjectDetail} />
           <Route path="/case-studies" component={CaseStudies} />
           <Route path="/blog" component={Blog} />
           <Route path="/careers" component={Careers} />

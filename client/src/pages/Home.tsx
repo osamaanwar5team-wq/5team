@@ -24,9 +24,9 @@ const services = [
 ];
 
 const projects = [
-  { img: project1, title: "VIP Corporate Event", client: "DAMAC", category: "Events" },
-  { img: project2, title: "Luxury Pop-up", client: "Sephora", category: "Retail" },
-  { img: project3, title: "Tech Expo Stage", client: "Etisalat", category: "AV Solutions" },
+  { slug: "vip-corporate-event", img: project1, title: "VIP Corporate Event", client: "DAMAC", category: "Events" },
+  { slug: "luxury-pop-up", img: project2, title: "Luxury Pop-up", client: "Sephora", category: "Retail" },
+  { slug: "tech-expo-stage", img: project3, title: "Tech Expo Stage", client: "Etisalat", category: "AV Solutions" },
 ];
 
 export function Home() {
@@ -170,7 +170,7 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.map((project, idx) => (
-              <Link key={idx} href="/contact">
+              <Link key={idx} href={`/projects/${project.slug}`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/5] block h-full w-full">
                   <img 
                     src={project.img} 

@@ -5,12 +5,12 @@ import project2 from "@/assets/images/project-2.png";
 import project3 from "@/assets/images/project-3.png";
 
 const portfolioItems = [
-  { id: 1, title: "VIP Corporate Event", category: "Events", client: "DAMAC", img: project1 },
-  { id: 2, title: "Luxury Pop-up", category: "Retail", client: "Sephora", img: project2 },
-  { id: 3, title: "Tech Expo Stage", category: "Exhibition", client: "Etisalat", img: project3 },
-  { id: 4, title: "Gala Dinner Setup", category: "Events", client: "Emirates NBD", img: project1 },
-  { id: 5, title: "Product Launch Booth", category: "Retail", client: "Nakheel", img: project2 },
-  { id: 6, title: "Immersive Light Tunnel", category: "Fabrication", client: "Dubai Tourism", img: project3 },
+  { id: 1, slug: "vip-corporate-event", title: "VIP Corporate Event", category: "Events", client: "DAMAC", img: project1 },
+  { id: 2, slug: "luxury-pop-up", title: "Luxury Pop-up", category: "Retail", client: "Sephora", img: project2 },
+  { id: 3, slug: "tech-expo-stage", title: "Tech Expo Stage", category: "Exhibition", client: "Etisalat", img: project3 },
+  { id: 4, slug: "gala-dinner-setup", title: "Gala Dinner Setup", category: "Events", client: "Emirates NBD", img: project1 },
+  { id: 5, slug: "product-launch-booth", title: "Product Launch Booth", category: "Retail", client: "Nakheel", img: project2 },
+  { id: 6, slug: "immersive-light-tunnel", title: "Immersive Light Tunnel", category: "Fabrication", client: "Dubai Tourism", img: project3 },
 ];
 
 const categories = ["All", "Exhibition", "Events", "Retail", "Fabrication"];
@@ -60,7 +60,7 @@ export function Portfolio() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredItems.map((item) => (
-              <Link key={item.id} href="/contact">
+              <Link key={item.id} href={`/projects/${item.slug}`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3] bg-white/5 animate-in fade-in zoom-in duration-500 block">
                   <img 
                     src={item.img} 
