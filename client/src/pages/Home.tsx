@@ -54,7 +54,7 @@ export function Home() {
             </div>
             
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[1.1] tracking-tighter mb-6 animate-in slide-in-from-bottom-8 duration-700 delay-200">
-              WHERE <span className="text-primary text-stroke">EVERY DETAIL</span><br/> MATTERS
+              WHERE <span className="font-black text-left text-[#ffc300]">EVERY DETAIL</span><br/> MATTERS
             </h1>
             
             <p className="text-xl md:text-2xl text-white/60 font-light mb-10 max-w-2xl leading-relaxed animate-in slide-in-from-bottom-8 duration-700 delay-300">
