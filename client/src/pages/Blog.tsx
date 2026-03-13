@@ -5,6 +5,7 @@ import project1 from "@/assets/images/project-1.png";
 
 const posts = [
   {
+    slug: "sustainable-exhibition-stands",
     title: "The Future of Sustainable Exhibition Stands",
     category: "Exhibition Design",
     date: "Oct 12, 2025",
@@ -13,6 +14,7 @@ const posts = [
     excerpt: "Exploring eco-friendly materials and modular designs that reduce waste without compromising on premium aesthetics."
   },
   {
+    slug: "av-integration-events",
     title: "Mastering AV Integration in Corporate Events",
     category: "Event Production",
     date: "Sep 28, 2025",
@@ -21,6 +23,7 @@ const posts = [
     excerpt: "How to seamlessly blend lighting, sound, and visual displays to create truly immersive audience experiences."
   },
   {
+    slug: "luxury-retail-trends-2026",
     title: "Trends in Luxury Retail Fitouts for 2026",
     category: "Retail Fitout",
     date: "Sep 15, 2025",
@@ -51,8 +54,8 @@ export function Blog() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {posts.map((post, idx) => (
-              <Link key={idx} href="/contact">
-                <div className="glass-card rounded-sm overflow-hidden group cursor-pointer hover:border-primary/30 transition-colors h-full flex flex-col">
+              <Link key={idx} href={`/blog/${post.slug}`}>
+                <div className="glass-card rounded-sm overflow-hidden group cursor-pointer hover:border-primary/50 transition-colors h-full flex flex-col">
                   <div className="aspect-video overflow-hidden">
                     <img 
                       src={post.img} 
