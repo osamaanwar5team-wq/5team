@@ -3,14 +3,14 @@ import { Hammer, MonitorPlay, Brush, Box, Map, PenTool, LayoutTemplate, Truck } 
 import { Link } from "wouter";
 
 const allServices = [
-  { icon: LayoutTemplate, title: "Exhibition Stands", desc: "Custom designed and fabricated stands that maximize brand visibility at major trade shows.", tags: ["Custom Design", "Modular", "Double Decker"], slug: "exhibition-stands" },
-  { icon: Box, title: "Event Production", desc: "Comprehensive staging, seating, and thematic environments for corporate and VIP events.", tags: ["Staging", "Theming", "Rigging"], slug: "event-production" },
-  { icon: Map, title: "Retail Displays", desc: "High-end pop-ups, kiosks, and permanent retail fixtures that drive foot traffic and sales.", tags: ["Kiosks", "Pop-ups", "Product Displays"], slug: "retail-displays" },
-  { icon: MonitorPlay, title: "AV Solutions", desc: "State-of-the-art audio, video, and lighting integration to create immersive experiences.", tags: ["LED Screens", "Lighting Design", "Sound Systems"], slug: "av-solutions" },
-  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry and joinery for custom furniture, paneling, and structural elements.", tags: ["Custom Furniture", "Joinery", "CNC Routing"], slug: "wood-works" },
-  { icon: Brush, title: "Artistic Fabrication", desc: "Unique sculptural elements, prop making, and specialized painting for thematic setups.", tags: ["Styrofoam", "Fiberglass", "Sculptures"], slug: "artistic-fabrication" },
-  { icon: PenTool, title: "Signage & Branding", desc: "Acrylic signboards, 3D lettering, and illuminated branding elements.", tags: ["3D Letters", "Neon Signs", "Wayfinding"], slug: "signage-branding" },
-  { icon: Truck, title: "Logistics & Install", desc: "End-to-end transport, handling, and on-site execution ensuring safe delivery.", tags: ["Transport", "Setup", "Dismantling"], slug: "logistics-install" }
+  { icon: LayoutTemplate, title: "Exhibition Stands", desc: "Custom designed and fabricated stands that maximize brand visibility at major trade shows.", tags: ["Custom Design", "Modular", "Double Decker"] },
+  { icon: Box, title: "Event Production", desc: "Comprehensive staging, seating, and thematic environments for corporate and VIP events.", tags: ["Staging", "Theming", "Rigging"] },
+  { icon: Map, title: "Retail Displays", desc: "High-end pop-ups, kiosks, and permanent retail fixtures that drive foot traffic and sales.", tags: ["Kiosks", "Pop-ups", "Product Displays"] },
+  { icon: MonitorPlay, title: "AV Solutions", desc: "State-of-the-art audio, video, and lighting integration to create immersive experiences.", tags: ["LED Screens", "Lighting Design", "Sound Systems"] },
+  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry and joinery for custom furniture, paneling, and structural elements.", tags: ["Custom Furniture", "Joinery", "CNC Routing"] },
+  { icon: Brush, title: "Artistic Fabrication", desc: "Unique sculptural elements, prop making, and specialized painting for thematic setups.", tags: ["Styrofoam", "Fiberglass", "Sculptures"] },
+  { icon: PenTool, title: "Signage & Branding", desc: "Acrylic signboards, 3D lettering, and illuminated branding elements.", tags: ["3D Letters", "Neon Signs", "Wayfinding"] },
+  { icon: Truck, title: "Logistics & Install", desc: "End-to-end transport, handling, and on-site execution ensuring safe delivery.", tags: ["Transport", "Setup", "Dismantling"] }
 ];
 
 export function Services() {
@@ -34,27 +34,28 @@ export function Services() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {allServices.map((service, idx) => (
-              <Link key={idx} href={`/services/${service.slug}`}>
-                <div className="glass-card p-10 group hover:border-primary/40 transition-all duration-300 h-full cursor-pointer block">
+              <Link key={idx} href="/contact">
+                <div className="glass-card p-10 group hover:border-primary/40 transition-all duration-300 cursor-pointer h-full block">
                   <div className="flex items-start gap-6">
                     <div className="w-16 h-16 bg-white/5 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary transition-colors duration-300">
                       <service.icon className="w-8 h-8 text-primary group-hover:text-black transition-colors" />
                     </div>
-                  <div>
-                    <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
-                    <p className="text-white/60 text-sm leading-relaxed mb-6">
-                      {service.desc}
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      {service.tags.map(tag => (
-                        <span key={tag} className="text-xs font-medium px-3 py-1 bg-white/5 rounded-full text-white/70">
-                          {tag}
-                        </span>
-                      ))}
+                    <div>
+                      <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
+                      <p className="text-white/60 text-sm leading-relaxed mb-6">
+                        {service.desc}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {service.tags.map(tag => (
+                          <span key={tag} className="text-xs font-medium px-3 py-1 bg-white/5 rounded-full text-white/70">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

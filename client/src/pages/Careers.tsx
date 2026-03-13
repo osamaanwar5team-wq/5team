@@ -68,7 +68,7 @@ export function Careers() {
                     </div>
                   </div>
                 </div>
-                <Link href="/careers">
+                <Link href="/contact">
                   <Button variant="ghost" className="shrink-0 group-hover:bg-primary group-hover:text-black">
                     Apply Now <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
