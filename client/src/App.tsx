@@ -8,9 +8,11 @@ import NotFound from "@/pages/not-found";
 import { Home } from "@/pages/Home";
 import { About } from "@/pages/About";
 import { Services } from "@/pages/Services";
+import { ServiceDetail } from "@/pages/ServiceDetail";
 import { Portfolio } from "@/pages/Portfolio";
 import { CaseStudies } from "@/pages/CaseStudies";
 import { Blog } from "@/pages/Blog";
+import { BlogPost } from "@/pages/BlogPost";
 import { Contact } from "@/pages/Contact";
 import { Careers } from "@/pages/Careers";
 import { Navbar } from "@/components/layout/Navbar";
@@ -38,9 +40,11 @@ function Router() {
           <Route path="/" component={Home} />
           <Route path="/about" component={About} />
           <Route path="/services" component={Services} />
+          <Route path="/services/:id" component={ServiceDetail} />
           <Route path="/projects" component={Portfolio} />
           <Route path="/case-studies" component={CaseStudies} />
           <Route path="/blog" component={Blog} />
+          <Route path="/blog/:slug" component={BlogPost} />
           <Route path="/careers" component={Careers} />
           <Route path="/contact" component={Contact} />
           {/* Fallback to 404 */}

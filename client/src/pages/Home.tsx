@@ -15,12 +15,12 @@ import woodImg from "@/assets/images/service-wood.png";
 import artImg from "@/assets/images/service-art.png";
 
 const services = [
-  { icon: Layout, title: "Exhibition", desc: "Custom stands that command attention", img: exhibitionImg },
-  { icon: Settings, title: "Events", desc: "End-to-end production solutions", img: eventsImg },
-  { icon: HomeIcon, title: "Retail Displays", desc: "Engaging pop-ups & kiosks", img: retailImg },
-  { icon: MonitorPlay, title: "AV Solutions", desc: "Immersive tech & lighting", img: avImg },
-  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry & joinery", img: woodImg },
-  { icon: Brush, title: "Artistic Fabrication", desc: "Unique structural designs", img: artImg }
+  { icon: Layout, title: "Exhibition", desc: "Custom stands that command attention", img: exhibitionImg, slug: "exhibition-stands" },
+  { icon: Settings, title: "Events", desc: "End-to-end production solutions", img: eventsImg, slug: "event-production" },
+  { icon: HomeIcon, title: "Retail Displays", desc: "Engaging pop-ups & kiosks", img: retailImg, slug: "retail-displays" },
+  { icon: MonitorPlay, title: "AV Solutions", desc: "Immersive tech & lighting", img: avImg, slug: "av-solutions" },
+  { icon: Hammer, title: "Wood Works", desc: "Precision carpentry & joinery", img: woodImg, slug: "wood-works" },
+  { icon: Brush, title: "Artistic Fabrication", desc: "Unique structural designs", img: artImg, slug: "artistic-fabrication" }
 ];
 
 const projects = [
@@ -135,7 +135,7 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service, idx) => (
-              <Link key={idx} href="/services">
+              <Link key={idx} href={`/services/${service.slug}`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3] block h-full w-full">
                   <img 
                     src={service.img} 
@@ -170,7 +170,7 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.map((project, idx) => (
-              <Link key={idx} href="/contact">
+              <Link key={idx} href={`/projects`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/5] block h-full w-full">
                   <img 
                     src={project.img} 

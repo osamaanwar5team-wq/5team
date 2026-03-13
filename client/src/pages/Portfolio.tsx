@@ -60,7 +60,7 @@ export function Portfolio() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredItems.map((item) => (
-              <Link key={item.id} href="/contact">
+              <Link key={item.id} href={`/case-studies`}>
                 <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3] bg-white/5 animate-in fade-in zoom-in duration-500 block">
                   <img 
                     src={item.img} 
