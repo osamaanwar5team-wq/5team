@@ -6,6 +6,13 @@ import project1 from "@/assets/images/project-1.png";
 import project2 from "@/assets/images/project-2.png";
 import project3 from "@/assets/images/project-3.png";
 
+// Import client logos
+import client1 from "@/assets/images/client-1.png";
+import client2 from "@/assets/images/client-2.png";
+import client3 from "@/assets/images/client-3.png";
+import client4 from "@/assets/images/client-4.png";
+import client5 from "@/assets/images/client-5.png";
+
 // Import service images
 import exhibitionImg from "@/assets/images/service-exhibition.png";
 import eventsImg from "@/assets/images/service-events.png";
@@ -201,7 +208,7 @@ export function Home() {
 
       {/* Clients Marquee Section */}
       <section className="py-24 bg-black border-t border-white/5 overflow-hidden">
-        <div className="container mx-auto px-6 md:px-12 text-center mb-12">
+        <div className="container mx-auto px-6 md:px-12 text-center mb-16">
           <span className="text-white/40 text-sm font-bold tracking-widest uppercase">Trusted By Industry Leaders</span>
         </div>
         
@@ -214,10 +221,23 @@ export function Home() {
             {/* Group repeated twice to allow seamless scrolling to 50% */}
             {[...Array(2)].map((_, i) => (
               <div key={i} className="flex items-center gap-16 md:gap-32 px-8 md:px-16 shrink-0">
-                {["DAMAC", "SEPHORA", "ETISALAT", "EMIRATES NBD", "NAKHEEL", "DUBAI TOURISM", "ROLEX", "MERCEDES-BENZ"].map((client, idx) => (
-                  <span key={idx} className="text-3xl md:text-5xl font-black text-white/10 hover:text-white/30 transition-colors uppercase whitespace-nowrap cursor-default">
-                    {client}
-                  </span>
+                {[
+                  { img: client1, name: "Client 1" },
+                  { img: client2, name: "Client 2" },
+                  { img: client3, name: "Client 3" },
+                  { img: client4, name: "Client 4" },
+                  { img: client5, name: "Client 5" },
+                  { img: client1, name: "Client 6" },
+                  { img: client2, name: "Client 7" },
+                  { img: client3, name: "Client 8" }
+                ].map((client, idx) => (
+                  <div key={idx} className="h-16 md:h-20 w-auto opacity-30 hover:opacity-100 transition-opacity grayscale hover:grayscale-0 duration-300">
+                    <img 
+                      src={client.img} 
+                      alt={client.name} 
+                      className="h-full w-auto object-contain brightness-0 invert" 
+                    />
+                  </div>
                 ))}
               </div>
             ))}
