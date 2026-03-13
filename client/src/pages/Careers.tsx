@@ -3,10 +3,10 @@ import { Briefcase, ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 
 const jobs = [
-  { id: 1, title: "Senior 3D Designer", department: "Design Studio", type: "Full-Time", location: "Dubai, UAE" },
-  { id: 2, title: "Project Manager (Exhibitions)", department: "Operations", type: "Full-Time", location: "Dubai, UAE" },
-  { id: 3, title: "Lead Carpenter", department: "Workshop", type: "Full-Time", location: "Dubai, UAE" },
-  { id: 4, title: "AV Technician", department: "Technical", type: "Full-Time", location: "Dubai, UAE" }
+  { id: 1, slug: "senior-3d-designer", title: "Senior 3D Designer", department: "Design Studio", type: "Full-Time", location: "Dubai, UAE" },
+  { id: 2, slug: "project-manager", title: "Project Manager (Exhibitions)", department: "Operations", type: "Full-Time", location: "Dubai, UAE" },
+  { id: 3, slug: "lead-carpenter", title: "Lead Carpenter", department: "Workshop", type: "Full-Time", location: "Dubai, UAE" },
+  { id: 4, slug: "av-technician", title: "AV Technician", department: "Technical", type: "Full-Time", location: "Dubai, UAE" }
 ];
 
 export function Careers() {
@@ -68,7 +68,7 @@ export function Careers() {
                     </div>
                   </div>
                 </div>
-                <Link href="/contact">
+                <Link href={`/careers/${job.slug}`}>
                   <Button variant="ghost" className="shrink-0 group-hover:bg-primary group-hover:text-black">
                     Apply Now <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>

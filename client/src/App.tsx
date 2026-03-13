@@ -16,6 +16,7 @@ import { CaseStudyDetail } from "@/pages/CaseStudyDetail";
 import { Blog } from "@/pages/Blog";
 import { Contact } from "@/pages/Contact";
 import { Careers } from "@/pages/Careers";
+import { JobDetail } from "@/pages/JobDetail";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
@@ -48,6 +49,7 @@ function Router() {
           <Route path="/case-studies/:slug" component={CaseStudyDetail} />
           <Route path="/blog" component={Blog} />
           <Route path="/careers" component={Careers} />
+          <Route path="/careers/:slug" component={JobDetail} />
           <Route path="/contact" component={Contact} />
           {/* Fallback to 404 */}
           <Route component={NotFound} />
