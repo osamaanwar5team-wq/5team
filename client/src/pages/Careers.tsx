@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Briefcase, ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 
 const jobs = [
   { id: 1, title: "Senior 3D Designer", department: "Design Studio", type: "Full-Time", location: "Dubai, UAE" },
@@ -67,9 +68,11 @@ export function Careers() {
                     </div>
                   </div>
                 </div>
-                <Button variant="ghost" className="shrink-0 group-hover:bg-primary group-hover:text-black">
-                  Apply Now <ArrowRight className="w-4 h-4 ml-2" />
-                </Button>
+                <Link href="/contact">
+                  <Button variant="ghost" className="shrink-0 group-hover:bg-primary group-hover:text-black">
+                    Apply Now <ArrowRight className="w-4 h-4 ml-2" />
+                  </Button>
+                </Link>
               </div>
             ))}
           </div>
@@ -77,9 +80,11 @@ export function Careers() {
           <div className="mt-16 glass-card p-8 text-center rounded-sm border-dashed border-white/20">
             <h3 className="text-2xl font-bold mb-4">Don't see a fit?</h3>
             <p className="text-white/60 mb-6">Send your portfolio and resume directly to us, and we'll keep you in mind for future openings.</p>
-            <Button variant="outline" className="border-white/20 hover:bg-white/5">
-              Email info@5team.me
-            </Button>
+            <a href="mailto:info@5team.me">
+              <Button variant="outline" className="border-white/20 hover:bg-white/5">
+                Email info@5team.me
+              </Button>
+            </a>
           </div>
         </div>
       </section>

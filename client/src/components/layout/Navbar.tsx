@@ -70,9 +70,11 @@ export function Navbar() {
             <span className="text-sm font-medium">+971 4 346 9241</span>
           </div>
           
-          <Button className="hidden md:inline-flex bg-primary text-black hover:bg-primary/90 font-bold rounded-none px-6">
-            REQUEST A QUOTE
-          </Button>
+          <Link href="/contact">
+            <Button className="hidden md:inline-flex bg-primary text-black hover:bg-primary/90 font-bold rounded-none px-6">
+              REQUEST A QUOTE
+            </Button>
+          </Link>
 
           <button
             className="lg:hidden text-white"
@@ -98,9 +100,14 @@ export function Navbar() {
               </span>
             </Link>
           ))}
-          <Button className="w-full bg-primary text-black hover:bg-primary/90 font-bold rounded-none mt-4">
-            REQUEST A QUOTE
-          </Button>
+          <Link href="/contact">
+            <Button 
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="w-full bg-primary text-black hover:bg-primary/90 font-bold rounded-none mt-4"
+            >
+              REQUEST A QUOTE
+            </Button>
+          </Link>
         </div>
       )}
     </header>

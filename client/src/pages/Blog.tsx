@@ -1,4 +1,5 @@
 import { Calendar, User } from "lucide-react";
+import { Link } from "wouter";
 import teamImg from "@/assets/images/about-team.png";
 import project1 from "@/assets/images/project-1.png";
 
@@ -50,35 +51,37 @@ export function Blog() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {posts.map((post, idx) => (
-              <div key={idx} className="glass-card rounded-sm overflow-hidden group cursor-pointer hover:border-primary/30 transition-colors">
-                <div className="aspect-video overflow-hidden">
-                  <img 
-                    src={post.img} 
-                    alt={post.title} 
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                  />
-                </div>
-                <div className="p-8">
-                  <span className="text-primary text-xs font-bold tracking-widest uppercase mb-4 block">
-                    {post.category}
-                  </span>
-                  <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-primary transition-colors leading-tight">
-                    {post.title}
-                  </h3>
-                  <p className="text-white/60 text-sm leading-relaxed mb-6 line-clamp-3">
-                    {post.excerpt}
-                  </p>
-                  
-                  <div className="flex items-center justify-between text-xs text-white/40 pt-6 border-t border-white/10">
-                    <div className="flex items-center gap-2">
-                      <Calendar className="w-3 h-3" /> {post.date}
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <User className="w-3 h-3" /> {post.author}
+              <Link key={idx} href="/contact">
+                <div className="glass-card rounded-sm overflow-hidden group cursor-pointer hover:border-primary/30 transition-colors h-full flex flex-col">
+                  <div className="aspect-video overflow-hidden">
+                    <img 
+                      src={post.img} 
+                      alt={post.title} 
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    />
+                  </div>
+                  <div className="p-8 flex-grow flex flex-col">
+                    <span className="text-primary text-xs font-bold tracking-widest uppercase mb-4 block">
+                      {post.category}
+                    </span>
+                    <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-primary transition-colors leading-tight">
+                      {post.title}
+                    </h3>
+                    <p className="text-white/60 text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">
+                      {post.excerpt}
+                    </p>
+                    
+                    <div className="flex items-center justify-between text-xs text-white/40 pt-6 border-t border-white/10 mt-auto">
+                      <div className="flex items-center gap-2">
+                        <Calendar className="w-3 h-3" /> {post.date}
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <User className="w-3 h-3" /> {post.author}
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

@@ -18,13 +18,13 @@ export function Footer() {
               Premium fabrication, event production, and exhibition solutions in Dubai. Where every detail matters, and perfection is our standard.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
                 <Linkedin className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50 hover:text-primary hover:border-primary transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
             </div>
@@ -34,11 +34,19 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold text-lg mb-6 tracking-tight">Quick Links</h4>
             <ul className="space-y-4">
-              {['Home', 'About Us', 'Services', 'Portfolio', 'Case Studies', 'Blog', 'Contact'].map((item) => (
-                <li key={item}>
-                  <Link href={`/${item.toLowerCase().replace(' ', '-')}`}>
-                    <span className="text-white/50 hover:text-primary transition-colors cursor-pointer text-sm font-medium">
-                      {item}
+              {[
+                { name: 'Home', path: '/' },
+                { name: 'About Us', path: '/about' },
+                { name: 'Services', path: '/services' },
+                { name: 'Portfolio', path: '/projects' },
+                { name: 'Case Studies', path: '/case-studies' },
+                { name: 'Blog', path: '/blog' },
+                { name: 'Contact', path: '/contact' }
+              ].map((item) => (
+                <li key={item.name}>
+                  <Link href={item.path}>
+                    <span className="text-white/50 hover:text-primary transition-colors cursor-pointer text-sm font-medium block">
+                      {item.name}
                     </span>
                   </Link>
                 </li>
@@ -53,7 +61,7 @@ export function Footer() {
               {['Exhibition Stands', 'Event Production', 'Retail Displays', 'AV Solutions', 'Custom Furniture', 'Interior Fitout'].map((item) => (
                 <li key={item}>
                   <Link href="/services">
-                    <span className="text-white/50 hover:text-primary transition-colors cursor-pointer text-sm font-medium">
+                    <span className="text-white/50 hover:text-primary transition-colors cursor-pointer text-sm font-medium block">
                       {item}
                     </span>
                   </Link>

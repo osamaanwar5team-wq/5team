@@ -2,9 +2,19 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { MapPin, Phone, Mail } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
 import officeImg from "@/assets/images/contact-office.png";
 
 export function Contact() {
+  const { toast } = useToast();
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    toast({
+      title: "Message Sent!",
+      description: "We've received your request and will get back to you shortly.",
+    });
+  };
   return (
     <div className="flex flex-col min-h-screen pt-24 bg-background">
       {/* Header */}
@@ -81,7 +91,7 @@ export function Contact() {
               
               <h3 className="text-2xl font-bold mb-8 relative z-10">Request a Quote</h3>
               
-              <form className="space-y-6 relative z-10" onSubmit={(e) => e.preventDefault()}>
+              <form className="space-y-6 relative z-10" onSubmit={handleSubmit}>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-xs font-bold text-white/50 uppercase tracking-wider">Name</label>
@@ -131,9 +141,16 @@ export function Contact() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-           <Button variant="outline" className="bg-black/50 backdrop-blur-sm border-white/20 pointer-events-auto hover:bg-primary hover:text-black hover:border-primary">
-             VIEW ON GOOGLE MAPS
-           </Button>
+           <a 
+             href="https://maps.google.com/?q=Warehouse+7+Ras+Al+Khor+Industrial+Area+2+Dubai+UAE" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             className="pointer-events-auto"
+           >
+             <Button variant="outline" className="bg-black/50 backdrop-blur-sm border-white/20 hover:bg-primary hover:text-black hover:border-primary">
+               VIEW ON GOOGLE MAPS
+             </Button>
+           </a>
         </div>
       </section>
     </div>

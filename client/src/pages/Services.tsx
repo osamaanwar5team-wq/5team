@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Hammer, MonitorPlay, Brush, Box, Map, PenTool, LayoutTemplate, Truck } from "lucide-react";
+import { Link } from "wouter";
 
 const allServices = [
   { icon: LayoutTemplate, title: "Exhibition Stands", desc: "Custom designed and fabricated stands that maximize brand visibility at major trade shows.", tags: ["Custom Design", "Modular", "Double Decker"] },
@@ -33,26 +34,28 @@ export function Services() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {allServices.map((service, idx) => (
-              <div key={idx} className="glass-card p-10 group hover:border-primary/40 transition-all duration-300">
-                <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-white/5 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary transition-colors duration-300">
-                    <service.icon className="w-8 h-8 text-primary group-hover:text-black transition-colors" />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
-                    <p className="text-white/60 text-sm leading-relaxed mb-6">
-                      {service.desc}
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      {service.tags.map(tag => (
-                        <span key={tag} className="text-xs font-medium px-3 py-1 bg-white/5 rounded-full text-white/70">
-                          {tag}
-                        </span>
-                      ))}
+              <Link key={idx} href="/contact">
+                <div className="glass-card p-10 group hover:border-primary/40 transition-all duration-300 cursor-pointer h-full block">
+                  <div className="flex items-start gap-6">
+                    <div className="w-16 h-16 bg-white/5 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary transition-colors duration-300">
+                      <service.icon className="w-8 h-8 text-primary group-hover:text-black transition-colors" />
+                    </div>
+                    <div>
+                      <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
+                      <p className="text-white/60 text-sm leading-relaxed mb-6">
+                        {service.desc}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {service.tags.map(tag => (
+                          <span key={tag} className="text-xs font-medium px-3 py-1 bg-white/5 rounded-full text-white/70">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -65,9 +68,11 @@ export function Services() {
           <p className="text-black/80 font-medium mb-10 max-w-xl mx-auto">
             Our specialized team can fabricate almost anything. Let us know what you're looking to build.
           </p>
-          <Button size="lg" className="bg-black text-white hover:bg-black/80 font-bold h-14 px-8 rounded-none">
-            REQUEST A QUOTE
-          </Button>
+          <Link href="/contact">
+            <Button size="lg" className="bg-black text-white hover:bg-black/80 font-bold h-14 px-8 rounded-none">
+              REQUEST A QUOTE
+            </Button>
+          </Link>
         </div>
       </section>
     </div>

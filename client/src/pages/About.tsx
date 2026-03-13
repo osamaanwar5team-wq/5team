@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { Link } from "wouter";
 import teamImg from "@/assets/images/about-team.png";
 
 export function About() {
@@ -90,9 +91,11 @@ export function About() {
       <section className="py-24 text-center">
         <div className="container mx-auto px-6">
           <h2 className="text-3xl md:text-5xl font-bold mb-8">Ready to work with our team?</h2>
-          <Button size="lg" className="bg-primary text-black hover:bg-white font-bold h-14 px-8 rounded-none">
-            START A CONVERSATION
-          </Button>
+          <Link href="/contact">
+            <Button size="lg" className="bg-primary text-black hover:bg-white font-bold h-14 px-8 rounded-none">
+              START A CONVERSATION
+            </Button>
+          </Link>
         </div>
       </section>
     </div>

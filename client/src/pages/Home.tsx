@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Settings, Layout, MonitorPlay, Hammer, Brush, Home as HomeIcon } from "lucide-react";
+import { Link, useLocation } from "wouter";
 import heroBg from "@/assets/images/hero-bg.png";
 import project1 from "@/assets/images/project-1.png";
 import project2 from "@/assets/images/project-2.png";
@@ -61,12 +62,16 @@ export function Home() {
             </p>
             
             <div className="flex flex-wrap items-center gap-6 animate-in slide-in-from-bottom-8 duration-700 delay-500">
-              <Button size="lg" className="bg-primary text-black hover:bg-white font-bold h-14 px-8 rounded-none text-base transition-colors duration-300">
-                VIEW PORTFOLIO
-              </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 rounded-none text-base border-white/20 text-white hover:bg-white/5 hover:border-white transition-all duration-300">
-                CONTACT US
-              </Button>
+              <Link href="/projects">
+                <Button size="lg" className="bg-primary text-black hover:bg-white font-bold h-14 px-8 rounded-none text-base transition-colors duration-300">
+                  VIEW PORTFOLIO
+                </Button>
+              </Link>
+              <Link href="/contact">
+                <Button size="lg" variant="outline" className="h-14 px-8 rounded-none text-base border-white/20 text-white hover:bg-white/5 hover:border-white transition-all duration-300">
+                  CONTACT US
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -89,10 +94,12 @@ export function Home() {
               <p className="text-white/60 leading-relaxed mb-8 text-lg font-light">
                 5 Team is a premium fabrication and event production company serving clients across Dubai and the UAE. We specialize in transforming bold concepts into breathtaking realities, offering full-service solutions from initial design through meticulous fabrication to flawless installation.
               </p>
-              <Button variant="link" className="text-primary p-0 h-auto font-bold text-lg hover:no-underline group">
-                LEARN MORE ABOUT US
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
-              </Button>
+              <Link href="/about">
+                <Button variant="link" className="text-primary p-0 h-auto font-bold text-lg hover:no-underline group">
+                  LEARN MORE ABOUT US
+                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+                </Button>
+              </Link>
             </div>
             
             <div className="grid grid-cols-2 gap-4">
@@ -119,30 +126,34 @@ export function Home() {
               <span className="text-primary text-sm font-bold tracking-widest uppercase mb-4 block">Our Expertise</span>
               <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Comprehensive<br/>Fabrication Solutions</h2>
             </div>
-            <Button variant="outline" className="border-white/10 hover:bg-white/5 rounded-none shrink-0">
-              VIEW ALL SERVICES
-            </Button>
+            <Link href="/services">
+              <Button variant="outline" className="border-white/10 hover:bg-white/5 rounded-none shrink-0">
+                VIEW ALL SERVICES
+              </Button>
+            </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service, idx) => (
-              <div key={idx} className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3]">
-                <img 
-                  src={service.img} 
-                  alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>
-                
-                <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-300">
-                  <div className="w-12 h-12 bg-primary text-black rounded-xl flex items-center justify-center mb-4 transform scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300 delay-75">
-                    <service.icon className="w-6 h-6" />
+              <Link key={idx} href="/services">
+                <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/3] block h-full w-full">
+                  <img 
+                    src={service.img} 
+                    alt={service.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  
+                  <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-300">
+                    <div className="w-12 h-12 bg-primary text-black rounded-xl flex items-center justify-center mb-4 transform scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300 delay-75">
+                      <service.icon className="w-6 h-6" />
+                    </div>
+                    <h3 className="text-2xl font-bold mb-2 text-white">{service.title}</h3>
+                    <p className="text-white/70 text-sm leading-relaxed mb-4">{service.desc}</p>
+                    <div className="w-8 h-[1px] bg-white/20 group-hover:w-full group-hover:bg-primary transition-all duration-500 delay-150"></div>
                   </div>
-                  <h3 className="text-2xl font-bold mb-2 text-white">{service.title}</h3>
-                  <p className="text-white/70 text-sm leading-relaxed mb-4">{service.desc}</p>
-                  <div className="w-8 h-[1px] bg-white/20 group-hover:w-full group-hover:bg-primary transition-all duration-500 delay-150"></div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -159,27 +170,31 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.map((project, idx) => (
-              <div key={idx} className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/5]">
-                <img 
-                  src={project.img} 
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>
-                
-                <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-300">
-                  <span className="text-primary text-xs font-bold tracking-widest uppercase mb-2">{project.category}</span>
-                  <h3 className="text-2xl font-bold text-white mb-1">{project.title}</h3>
-                  <p className="text-white/70 text-sm font-medium">Client: {project.client}</p>
+              <Link key={idx} href="/contact">
+                <div className="group relative overflow-hidden rounded-sm cursor-pointer aspect-[4/5] block h-full w-full">
+                  <img 
+                    src={project.img} 
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  
+                  <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-300">
+                    <span className="text-primary text-xs font-bold tracking-widest uppercase mb-2">{project.category}</span>
+                    <h3 className="text-2xl font-bold text-white mb-1">{project.title}</h3>
+                    <p className="text-white/70 text-sm font-medium">Client: {project.client}</p>
+                  </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
           
           <div className="mt-16 text-center">
-            <Button size="lg" className="bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-black font-bold h-14 px-10 rounded-none transition-all duration-300">
-              EXPLORE FULL PORTFOLIO
-            </Button>
+            <Link href="/projects">
+              <Button size="lg" className="bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-black font-bold h-14 px-10 rounded-none transition-all duration-300">
+                EXPLORE FULL PORTFOLIO
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
@@ -196,9 +211,11 @@ export function Home() {
           <p className="text-black/80 font-medium text-xl max-w-2xl mx-auto mb-10">
             Let's collaborate to bring your vision to life with precision and style.
           </p>
-          <Button size="lg" className="bg-black text-white hover:bg-black/80 font-bold h-16 px-12 rounded-none text-lg">
-            START YOUR PROJECT
-          </Button>
+          <Link href="/contact">
+            <Button size="lg" className="bg-black text-white hover:bg-black/80 font-bold h-16 px-12 rounded-none text-lg">
+              START YOUR PROJECT
+            </Button>
+          </Link>
         </div>
       </section>
 
