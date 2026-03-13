@@ -199,6 +199,32 @@ export function Home() {
         </div>
       </section>
 
+      {/* Clients Marquee Section */}
+      <section className="py-24 bg-black border-t border-white/5 overflow-hidden">
+        <div className="container mx-auto px-6 md:px-12 text-center mb-12">
+          <span className="text-white/40 text-sm font-bold tracking-widest uppercase">Trusted By Industry Leaders</span>
+        </div>
+        
+        <div className="relative w-full flex overflow-hidden">
+          {/* Gradient masks for smooth fade edges */}
+          <div className="absolute inset-y-0 left-0 w-24 md:w-48 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none"></div>
+          <div className="absolute inset-y-0 right-0 w-24 md:w-48 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none"></div>
+          
+          <div className="animate-marquee flex items-center shrink-0">
+            {/* Group repeated twice to allow seamless scrolling to 50% */}
+            {[...Array(2)].map((_, i) => (
+              <div key={i} className="flex items-center gap-16 md:gap-32 px-8 md:px-16 shrink-0">
+                {["DAMAC", "SEPHORA", "ETISALAT", "EMIRATES NBD", "NAKHEEL", "DUBAI TOURISM", "ROLEX", "MERCEDES-BENZ"].map((client, idx) => (
+                  <span key={idx} className="text-3xl md:text-5xl font-black text-white/10 hover:text-white/30 transition-colors uppercase whitespace-nowrap cursor-default">
+                    {client}
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-32 relative overflow-hidden">
         <div className="absolute inset-0 bg-primary z-0">
