@@ -12,6 +12,7 @@ import { ServiceDetail } from "@/pages/ServiceDetail";
 import { Portfolio } from "@/pages/Portfolio";
 import { ProjectDetail } from "@/pages/ProjectDetail";
 import { CaseStudies } from "@/pages/CaseStudies";
+import { CaseStudyDetail } from "@/pages/CaseStudyDetail";
 import { Blog } from "@/pages/Blog";
 import { Contact } from "@/pages/Contact";
 import { Careers } from "@/pages/Careers";
@@ -44,6 +45,7 @@ function Router() {
           <Route path="/projects" component={Portfolio} />
           <Route path="/projects/:slug" component={ProjectDetail} />
           <Route path="/case-studies" component={CaseStudies} />
+          <Route path="/case-studies/:slug" component={CaseStudyDetail} />
           <Route path="/blog" component={Blog} />
           <Route path="/careers" component={Careers} />
           <Route path="/contact" component={Contact} />
