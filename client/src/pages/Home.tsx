@@ -201,7 +201,9 @@ export function Home() {
 
       {/* CTA Section */}
       <section className="py-32 relative overflow-hidden">
-        <div className="absolute inset-0 bg-primary z-0"></div>
+        <div className="absolute inset-0 bg-primary z-0">
+          <img src={heroBg} alt="Background" className="w-full h-full object-cover mix-blend-overlay opacity-30" />
+        </div>
         <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay z-0"></div>
         
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
