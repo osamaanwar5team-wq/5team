@@ -58,14 +58,14 @@
 
 /* Dark Mode - Primary theme */
 .dark, :root {
-  --background: 0 0% 5%; /* Very dark grey/black */
+  --background: 0 0% 0%; /* True Black from logo */
   --foreground: 0 0% 98%; /* Off white */
-  --card: 0 0% 8%; /* Slightly lighter than bg */
+  --card: 0 0% 3%; /* Slightly lighter than bg */
   --card-foreground: 0 0% 98%;
-  --popover: 0 0% 8%;
+  --popover: 0 0% 3%;
   --popover-foreground: 0 0% 98%;
   
-  --primary: 46 100% 50%; /* Vibrant Yellow */
+  --primary: 46 100% 50%; /* #ffc300 Brand Yellow */
   --primary-foreground: 0 0% 0%; /* Black text on yellow */
   
   --secondary: 0 0% 12%;

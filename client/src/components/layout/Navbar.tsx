@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone } from "lucide-react";
 import { useState, useEffect } from "react";
+import logoImg from "@/assets/images/logo.jpg";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -38,13 +39,8 @@ export function Navbar() {
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <div className="flex flex-col items-start cursor-pointer">
-            <span className="text-2xl font-black tracking-tighter text-white leading-none">
-              5<span className="text-primary">TEAM</span>
-            </span>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-white/50 font-medium mt-1">
-              Fabrication & Events
-            </span>
+          <div className="flex items-center cursor-pointer">
+            <img src={logoImg} alt="5 Team" className="h-8 md:h-10 object-contain" />
           </div>
         </Link>
 

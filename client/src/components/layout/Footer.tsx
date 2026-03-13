@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { MapPin, Phone, Mail, Instagram, Linkedin, Facebook } from "lucide-react";
+import logoImg from "@/assets/images/logo.jpg";
 
 export function Footer() {
   return (
@@ -10,9 +11,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-6">
             <div className="flex flex-col items-start">
-              <span className="text-3xl font-black tracking-tighter text-white leading-none">
-                5<span className="text-primary">TEAM</span>
-              </span>
+              <img src={logoImg} alt="5 Team" className="h-10 object-contain" />
             </div>
             <p className="text-white/50 text-sm leading-relaxed max-w-xs">
               Premium fabrication, event production, and exhibition solutions in Dubai. Where every detail matters, and perfection is our standard.
